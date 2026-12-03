@@ -1,5 +1,11 @@
 # Doc Diff
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-doc-diff — Compare two documents and see exactly what changed, clause by clause." width="100%">
+</p>
+<!-- visual:end -->
+
 Compare two documents and see exactly what changed, **clause by clause**.
 
 - **Demo (the app itself):** https://drsamonline.github.io/app-doc-diff/play/index.html

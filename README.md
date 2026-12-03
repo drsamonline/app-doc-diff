@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-doc-diff — Compare two documents and see exactly what changed, clause by clause." width="100%">
+  <img src="assets/readme/card.svg" alt="app-doc-diff — Forge app — offline, single-file, no account, no telemetry." width="100%">
 </p>
 <!-- visual:end -->
 

@@ -129,3 +129,10 @@ type instead, and the refusal says so.
 
 PolyForm Noncommercial 1.0.0 — see [LICENSE](LICENSE). No third-party dependencies; the two
 vendored kits are this project's own, same licence, unmodified — see [NOTICE](NOTICE).
+
+## Tests
+
+```
+node test-node.js
+114 passed, 0 failed
+```
